@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 Welcome to the Intertect course on Computer Architecture! Throughout this course you’ll learn about computer architecture by building an emulator for the MIPS I architecture. The MIPS family of architectures was created in the 1980s with MIPS I and has been updated continuously since then, with the last release coming in 2014. However, we are just going to focus on the original implementation because it serves as a wonderful introduction  without becoming overly complex.
 
