@@ -5,7 +5,7 @@ Welcome to the Intertect course on Computer Architecture! Throughout this course
 There are a great many topics in computer architecture. Our focus will be mostly from the programmer side of things. We won’t be building the processor itself, but rather code that emulates the processor at progressively lower levels of abstraction. This will give you a strong overview of how processors generally work. There is much that is too complex for us to cover, but once you’ve completed this material, you should have the tools to integrate that knowledge yourself.
 
 ## Lessons
-Don’t worry if you don’t understand this terminology just yet. We’ll explain everything you’ll need to know before beginning the coding portion of the lesson.
+Don’t worry if you don’t understand this terminology just yet. We’ll explain everything you’ll need to know before beginning the coding portion of the lesson. The addendums will be self-contained explorations into more advanced topics in Computer Architecture that are too complex or ill-suited for visualizations. We will do our best to illustrate the concepts clearly in writing and in pictures.
 
 - Lesson 1 - Assembly Interpreter
 - Lesson 2 - Machine Language Interpreter
@@ -13,7 +13,16 @@ Don’t worry if you don’t understand this terminology just yet. We’ll expla
 - Lesson 4 - Data Hazards
 - Lesson 5 - Exceptions
 - Lesson 6 - Memory Hierarchy and Caching
-- Lesson 7 - Multicore and Cache Coherence
+- Lesson 7 (maybe addendum) - Multi-core and Cache Coherence
+- Addendum 1 (maybe lesson) - Floating Point
+- Addendum 2 - Hyperthreading
+- Addendum 3 - Out-of-order and Speculative Execution
+- Addendum 4 - Superscalar Processors
+- Addendum 5 - How Do Operating Systems Interact With Processors?
+- Addendum 6 - Peripherals and DMA
+- Addendum 7 - The Hardware
+- Addendum 8 - Digital Logic
+- Addendum 9 - GPUs
 
 ## Terminology
 Some of the more complex terminology will be explained more in-depth when we get to the lessons on those topics.
