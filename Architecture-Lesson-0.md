@@ -23,6 +23,7 @@ Don’t worry if you don’t understand this terminology just yet. We’ll expla
 - Addendum 7 - The Hardware
 - Addendum 8 - Digital Logic
 - Addendum 9 - GPUs
+- Addendum 10 - Co-processors
 
 ## Terminology
 Some of the more complex terminology will be explained more in-depth when we get to the lessons on those topics.
