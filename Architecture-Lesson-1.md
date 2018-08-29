@@ -14,10 +14,6 @@ Welcome to the first lesson! The goal of this lesson to familiarize you with ass
 ### Add Immediate Unsigned (`addiu`)
 ### Subtract (`sub`)
 ### Subtract Unsigned (`subu`)
-### Multiply (`mult`)
-### Multiply (`multu`)
-### Divide (`div`)
-### Divide Unsigned (`divu`)
 
 
 ## Logic
@@ -30,25 +26,17 @@ Welcome to the first lesson! The goal of this lesson to familiarize you with ass
 ### Xor (`xor`)
 ### Xor Immediate (`xori`)
 ### Shift Left Logical (`sll`)
-### Shift Left Logical Variable (`sllv`)
 ### Shift Right Logical (`srl`)
-### Shift Right Logical Variable (`srlv`)
 ### Shift Right Arithmetic (`sra`)
-### Shift Right Arithmetic (`srav`)
 
 ## Control Flow
 
 ### Branch On Equal (`beq`)
 ### Branch Less Than (`blt`)
 ### Branch Greater Than (`bgt`)
-### Branch Less Than or Equal (`ble`)
-### Branch Greater Than or Equal (`bge`)
-### Branch Greater Than Or Equal To Zero (`bgez`)
-### Branch Greater Than Or Equal To Zero And Link (`bgezal`)
 ### Jump (`j`)
 ### Jump And Link (`jal`)
 ### Jump Register (`jr`)
-### Jump And Link Register (`jalr`)
 
 
 ## Memory / Registers
@@ -58,12 +46,11 @@ Welcome to the first lesson! The goal of this lesson to familiarize you with ass
 ### Load Word (`lw`)
 ### Load Upper Immediate (`lui`)
 ### Load Immediate (`li`)
+Note: This could be interesting not to demonstrate, but rather to show how pseudo-instructions work since it's impossible to have a 32 bit immediate value
+
 ### Store Byte (`sb`)
 ### Store Halfword (`sh`)
 ### Store Word (`sw`)
-### Move (`move`)
-### Move From HI (`mfhi`)
-### Move From Low (`mflo`)
 
 
 ## Comparison
@@ -76,6 +63,4 @@ Welcome to the first lesson! The goal of this lesson to familiarize you with ass
 
 ## Special
 
-### Load Linked (`ll`)
-### Store Conditional (`sc`)
 ### No Operation (`noop`)
