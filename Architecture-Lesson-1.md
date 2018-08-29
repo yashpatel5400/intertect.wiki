@@ -9,18 +9,18 @@ The MIPS architecture contains 32 general purpose registers. The name might make
 
 The general purpose registers are organized as follows
 
-- `0` (`$zero`)
-- `1` (`$at`)
-- `2-3` (`$v0-$v1`)
-- `4-7` (`$a0-$a3`)
-- `8-15` (`$t0-t7`)
-- `16-23` (`$s0-$s7`)
-- `24-25` (`$t8-$t9`)
-- `26-27` (`$k0-$k1`)
-- `28` (`gp`)
-- `29` (`sp`)
-- `30` (`fp`)
-- `31` (`ra`)
+- 0 (`$zero`)
+- 1 (`$at`)
+- 2-3 (`$v0-$v1`)
+- 4-7 (`$a0-$a3`)
+- 8-15 (`$t0-t7`)
+- 16-23 (`$s0-$s7`)
+- 24-25 (`$t8-$t9`)
+- 26-27 (`$k0-$k1`)
+- 28 (`gp`)
+- 29 (`sp`)
+- 30 (`fp`)
+- 31 (`ra`)
 
 All of these conventions are just that: conventions. There aren't any built-in requirement about how each of the registers is supposed to be used except for `$zero` since it's hardwired to `0` and `$ra` since it's modified by Jump * And Link instructions. For these lessons we will treat registers 2-27 as exactly the same, and all other registers as their conventions dictate.
 
