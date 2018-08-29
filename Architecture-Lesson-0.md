@@ -42,7 +42,7 @@ Register - A very small but very fast storage location (typically only 64 bits o
 
 - Cache - A cache is an area where the computer stores information that it thinks it will need again soon. It is arranged in a hierarchy such that each level is larger than the levels above it, but also slower. Caches work because data tends to be accessed in certain patterns. When data is accessed once, it tends to be accessed again (temporal locality), and often nearby data is accessed (spatial locality). Caching will be discussed in more depth in Lesson 6.
 
-- Assembly Language - A human-readable version of the instructions the computer will be executing. For example, you might write something like `add %r0, %r1` to add the contents of `r0` to `r1`, saving the result into `r1`. This will be the focus of Lesson 1.
+- Assembly Language - A human-readable version of the instructions the computer will be executing. For example, you might write something like `add %rs, %rt, %rd` to add the contents of `rs` to `rt`, saving the result into `rd`. This will be the focus of Lesson 1.
 
 - Machine Language - The version of the instructions that the processor itself reads and executes. Each instruction is encoded as a series of binary digits which are decoded by the processor before being executed. We’ll talk about decoding more in Lesson 2.
 
