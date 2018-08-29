@@ -8,7 +8,7 @@ Welcome to the first lesson! The goal of this lesson to familiarize you with ass
 
 ## Arithmetic
 
-### Add (`add $rd, $rs, $rt)
+### Add (`add $rd, $rs, $rt`)
 ### Add Unsigned (`addu`)
 ### Add Immediate (`addi`)
 ### Add Immediate Unsigned (`addiu`)
