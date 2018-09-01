@@ -169,15 +169,6 @@ Note: This could be interesting not to demonstrate, but rather to show how pseud
 ### Store Halfword (`sh`)
 ### Store Word (`sw`)
 
-
-## Comparison
-
-### Set Less Than (`slt`)
-### Set Less Than Immediate (`slti`)
-### Set Less Than Unsigned (`sltu`)
-### Set Less Than Immediate Unsigned (`sltiu`)
-
-
 ## Special
 
 ### No Operation (`noop`)
