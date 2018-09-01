@@ -143,10 +143,6 @@ if `$rs == $rt`, jump to the location specified by `val` shifted left by two pla
 
 if `$rs < $rt` (yes, this does seem quite backwards), jump to the location specified by `val` shifted left by two places (multiplied by 4)
 
-### Branch Greater Than (`bgt $rt, $rs, val`)
-
-if `$rs > $rt` (yes, this does seem quite backwards), jump to the location specified by `val` shifted left by two places (multiplied by 4)
-
 ### Jump (`j val`)
 
 Jump to the address specified in val shifted left 2 places (multiply by 4)
